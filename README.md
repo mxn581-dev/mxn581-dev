@@ -9,7 +9,7 @@ Case Western Reserve University
 
 I build ultra-compact, uncertainty-calibrated predictive models and causal world models for irregular dynamical systems—bridging continuous-time physiological modeling, conformal guarantees, and sub-milliwatt microcontroller deployment.
 
-Compression usually gets reported as one number: in-distribution accuracy. I care about the rest. Does a quantized model still transfer across hospitals, labs, and hardware targets, and what breaks first when it doesn't?
+My research is motivated by two fundamental questions. What can we predict about states we have never observed, and how little information is necessary to make reliable predictions and decisions? I am interested in understanding the mathematical limits of inference and translating those limits into computationally efficient learning systems that remain accessible in resource-constrained environments.
 
 **Systems & Software**
 
